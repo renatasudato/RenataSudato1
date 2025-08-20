@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Roboto', sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #5f52ab;
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -72,7 +72,7 @@ body {
 .profile-name {
     font-size: 28px;
     font-weight: 700;
-    color: #1976d2;
+    color: #c185f2;
     margin-bottom: 8px;
     letter-spacing: -0.5px;
 }
@@ -103,7 +103,7 @@ body {
     gap: 12px;
     font-size: 20px;
     font-weight: 600;
-    color: #1976d2;
+    color: #8a85f2;
     margin-bottom: 20px;
     padding-bottom: 8px;
     border-bottom: 2px solid #e3f2fd;
@@ -111,7 +111,7 @@ body {
 
 .section-title .material-icons {
     font-size: 24px;
-    color: #1976d2;
+    color: #8a85f2;
 }
 
 /* ===== SECCIÓN DE HABILIDADES ===== */
@@ -144,7 +144,8 @@ body {
 .skill-name {
     font-size: 16px;
     font-weight: 500;
-    color: #1976d2;
+    color: #5a2f91;
+
 }
 
 /* ===== SECCIONES DE FAVORITOS ===== */
@@ -167,7 +168,7 @@ body {
     color: #424242;
     font-weight: 400;
     transition: all 0.3s ease;
-    border-left: 4px solid #1976d2;
+    border-left: 4px solid #8e4cd9;
 }
 
 .favorite-item:hover {
@@ -303,7 +304,7 @@ body {
     }
     
     .profile-name {
-        color: #64b5f6;
+        color: #c185f2;
     }
     
     .profile-lastname {
